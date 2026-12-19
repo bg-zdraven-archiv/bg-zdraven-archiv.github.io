@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bg-zdraven-archiv.github.io/sitemap.xml
